@@ -7,7 +7,7 @@
 Таймер матча, схемы карт, прицел, сборки перков и статистика 1v1 в одном окне.  
 Бесплатная редакция работает без лицензии Entity.
 
-**[Скачать установщик Free · 3.0.0 · 191 МиБ](https://github.com/1006screw/Island-Timer-Dbd/releases/download/v3.0.0/EntityIslandFreeSetup.exe)** · [Что изменилось](https://github.com/1006screw/Island-Timer-Dbd/releases/tag/v3.0.0) · [Discord](https://discord.gg/B9Hu4hnT7e)
+**[Скачать последнюю версию Free](https://github.com/1006screw/Island-Timer-Dbd/releases/latest/download/EntityIslandFreeSetup.exe)** · [Что изменилось](https://github.com/1006screw/Island-Timer-Dbd/releases/latest) · [Discord](https://discord.gg/B9Hu4hnT7e)
 
 </div>
 
@@ -18,7 +18,7 @@
 <a id="install"></a>
 ## Установка и обновление
 
-1. Скачайте [EntityIslandFreeSetup.exe](https://github.com/1006screw/Island-Timer-Dbd/releases/download/v3.0.0/EntityIslandFreeSetup.exe). Для ручной установки достаточно этого файла.
+1. Скачайте [EntityIslandFreeSetup.exe](https://github.com/1006screw/Island-Timer-Dbd/releases/latest/download/EntityIslandFreeSetup.exe). Для ручной установки достаточно этого файла.
 2. Запустите установщик, выберите папку и укажите, нужны ли ярлыки и запуск вместе с Windows. В установщике и списке приложений Windows сохранилось название **Entity island**.
 3. Откройте Entity Overlay. Если окно настроек уже закрыто, нажмите правой кнопкой на значок Entity в области уведомлений рядом с часами и выберите **Настройки**.
 
@@ -27,7 +27,7 @@
 | Файл в разделе Releases | Для чего нужен |
 | --- | --- |
 | `EntityIslandFreeSetup.exe` | Установка или обновление вручную |
-| `EntityIslandFree-update-3.0.0.zip` | Пакет для встроенной проверки обновлений. Внутри тот же установщик |
+| `EntityIslandFree-update-<версия>.zip` | Пакет для встроенной проверки обновлений. Внутри тот же установщик |
 | `Source code (zip / tar.gz)` | Автоматические архивы GitHub с материалами этого репозитория. Приложения в них нет |
 
 Для запуска нужна Windows 10 или 11 с .NET Framework 4.8. Основные настройки и локальные инструменты доступны без подключения к сети. Интернет нужен для новостей, обновлений и статистики ладдера.
@@ -41,7 +41,7 @@
 Get-FileHash -Algorithm SHA256 .\EntityIslandFreeSetup.exe
 ```
 
-Сравните строку `Hash` с контрольной суммой установщика в [описании релиза](https://github.com/1006screw/Island-Timer-Dbd/releases/tag/v3.0.0). Регистр букв не важен. Если значения различаются, не запускайте файл.
+Сравните строку `Hash` с контрольной суммой установщика в [описании последнего релиза](https://github.com/1006screw/Island-Timer-Dbd/releases/latest). Регистр букв не важен. Если значения различаются, не запускайте файл.
 
 </details>
 
